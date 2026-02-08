@@ -1,0 +1,15 @@
+export const fr = {
+  appName: "Évaluation des compétences cognitives",
+  loginTitle: "Connexion",
+  loginSubtitle: "Accédez à la plateforme de préparation scolaire.",
+  email: "Email",
+  password: "Mot de passe",
+  continue: "Continuer",
+  adminDashboard: "Tableau de bord admin",
+  tests: "Tests",
+  results: "Résultats",
+  assignStudents: "Assigner des élèves",
+  startTest: "Commencer le test",
+  submitAnswers: "Soumettre",
+  remaining: "restant",
+};
