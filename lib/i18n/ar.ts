@@ -1,0 +1,15 @@
+export const ar = {
+  appName: "تقييم المهارات المعرفية",
+  loginTitle: "تسجيل الدخول",
+  loginSubtitle: "الوصول إلى منصة الاستعداد المدرسي.",
+  email: "البريد الإلكتروني",
+  password: "كلمة المرور",
+  continue: "متابعة",
+  adminDashboard: "لوحة الإدارة",
+  tests: "الاختبارات",
+  results: "النتائج",
+  assignStudents: "تعيين الطلاب",
+  startTest: "ابدأ الاختبار",
+  submitAnswers: "إرسال الإجابات",
+  remaining: "متبقي",
+};
